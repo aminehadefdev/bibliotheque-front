@@ -1,0 +1,12 @@
+:root{
+    --wrapper: 100%;
+    --container: 50%;
+    --mg-top-big: 50px;
+    --mg-top-medium: 25px;
+    --mg-top-small: 10px;
+
+    --input-search-radius: 40px;
+    --input-search-color: rgb(192, 192, 192);
+    --btn-search-color: #2359D3;
+    --logo-size: 160px;
+}
