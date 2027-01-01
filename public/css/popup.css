@@ -1,6 +1,6 @@
 .shadow {
     position: absolute;
-    z-index: 0;
+    z-index: 1;
     background-color: #7a7a7a80;
     width: 100vw;
     height: 100vh;
@@ -22,6 +22,7 @@
     justify-content: center;
     align-items: center;
     border: solid 2px var(--blue-color);
+    border-radius: 10px;
 }
 
 .popup>div {
@@ -46,6 +47,11 @@
     border: solid 2px var(--blue-color);
     color: var(--blue-color);
     box-shadow: 10px 3px 12px #cbcbcb
+}
+.popup>div>input[type="checkbox"]{
+    align-self: flex-start;
+    box-shadow: none;
+    width: 18px;
 }
 
 button{
