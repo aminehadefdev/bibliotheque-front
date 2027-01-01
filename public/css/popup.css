@@ -1,0 +1,130 @@
+.shadow {
+    position: absolute;
+    z-index: 0;
+    background-color: #7a7a7a80;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    -webkit-transform: scale(0);
+    transform: scale(0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup {
+    width: 35%;
+    padding: 25px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 2px var(--blue-color);
+}
+
+.popup>div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.popup>div>:last-child {
+    align-self: flex-end;
+}
+
+.popup>div>input {
+    width: 100%;
+    padding: 0 10px;
+    height: 45px;
+    border-radius: 10px;
+    border: solid 2px var(--blue-color);
+    color: var(--blue-color);
+    box-shadow: 10px 3px 12px #cbcbcb
+}
+
+button{
+    background-color: var(--blue-color);
+    color: #ffffff;
+    border: none;
+    padding: 10px 10px;
+    box-shadow: 2px 3px 5px #7c7c7c;
+    font-weight: bold;
+}
+
+.popup>div>button:hover{
+    color: var(--blue-color);
+    background-color: #ffffff;
+}
+
+
+
+
+
+.scale-up-center {
+    -webkit-animation: scale-up-center 0.2s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    animation: scale-up-center 0.2s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+
+@-webkit-keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+@keyframes scale-up-center {
+    0% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+
+    100% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+
+
+
+
+.scale-down-center {
+    -webkit-animation: scale-down-center 0.2s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    animation: scale-down-center 0.2s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+
+@-webkit-keyframes scale-down-center {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    100% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+}
+
+@keyframes scale-down-center {
+    0% {
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+
+    100% {
+        -webkit-transform: scale(0);
+        transform: scale(0);
+    }
+}

@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/index.css">
     <link rel="stylesheet" href="./css/decoration.css">
+    <link rel="stylesheet" href="./css/popup.css">
 </head>
 
 <body>
@@ -73,9 +74,29 @@
         <div class="flex-and-center felx-d-column flex-align-item-start wrapper">
             <div class="wrapper-book-header">
                 <h3>Nos livres</h3>
-                <div></div>
+                <div class="yello-div"></div>
+                <button class="mg-top-small" id="add-book">ajouter un livre</button>
+                <div class="shadow" id="shadow">
+                    <div class="popup" id="popup">
+                        <div>
+                            <label for="name-book">Nom du livre</label>
+                            <input placeholder="nom du livre" type="text" name="name-book" id="name-book">
+                        </div>
+                        <div>
+                            <label for="name-auhotor">Nom de l'autheur</label>
+                            <input placeholder="nom de l'autheur" type="text" name="name-auhotor" id="name-auhotor">
+                        </div>
+                        <div>
+                            <label for="publiched-year">Année de sorti</label>
+                            <input type="date" name="année de sorti" id="name-auhotor" name="name-auhotor">
+                        </div>
+                        <div>
+                            <button>Ajouter</button>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="wrapper flex-and-center wrapper-book-items">
+            <div class="wrapper flex-and-center wrapper-book-items mg-top-small">
                 <div class="book-item flex-and-center felx-d-column">
                     <div class="book-content-image">
                         <img src="./images/books/harry_potter.jpg" alt="">
@@ -190,6 +211,7 @@
         </div>
     </main>
     <footer></footer>
+    <script src="./js/index.js"></script>
 </body>
 
 </html>
