@@ -1,14 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  font-family: 'Poppins', sans-serif;
+  color: var(--blue-color);
+}
 *, *::before, *::after {
   box-sizing: border-box;
 }
 
 *:not(dialog) {
   margin: 0;
+
 }
 
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  background: var(--main-bg);
 }
 
 img, picture, video, canvas, svg {
@@ -28,6 +37,10 @@ input[type=text]:focus{
 
 p, h1, h2, h3, h4, h5, h6 {
   overflow-wrap: break-word;
+}
+
+p{
+  font-size: 12px;
 }
 
 h1{

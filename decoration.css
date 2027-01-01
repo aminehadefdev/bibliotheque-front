@@ -1,0 +1,28 @@
+.decoration{
+    position: absolute;
+    z-index: -1;
+    width: 35vw;
+    max-width: 270px;
+}
+
+.decoration-up-left{
+    top: -5px;
+    left: 0px;
+}
+.decoration-up-right{
+    top: -5px;
+    right: 0px;
+}
+.decoration-bottom-left{
+    bottom: -5px;
+    left: 0px;
+}
+.decoration-bottom-right{
+    bottom: -5px;
+    right: 0px;
+}
+.decoration-books{
+    right: 100px;
+    top: 100px;
+    max-width: 200px;
+}

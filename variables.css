@@ -7,6 +7,10 @@
 
     --input-search-radius: 40px;
     --input-search-color: rgb(192, 192, 192);
-    --btn-search-color: #2359D3;
+    --btn-search-color: #2563EB;
     --logo-size: 160px;
+
+    --main-bg: #F8FAFC;
+    --border-color-items-books: #EFF6FF;
+    --blue-color: #0B2D6B;
 }

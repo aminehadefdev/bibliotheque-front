@@ -1,42 +1,50 @@
-.flex-and-center{
+.flex-and-center {
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.felx-d-column{
+.flex-align-item-start {
+    align-items: start;
+}
+
+.felx-d-column {
     flex-direction: column;
 }
 
-.felx-d-row{
+.felx-d-row {
     flex-direction: row;
 }
 
-.wrapper{
+.wrapper {
     width: var(--wrapper);
 }
 
-.container{
+.container {
     width: var(--container);
 }
 
-.mg-top-big{
+.mg-top-big {
     margin-top: var(--mg-top-big);
 }
 
-.mg-top-medium{
+.mg-top-medium {
     margin-top: var(--mg-top-medium);
 }
 
-.mg-top-small{
+.mg-top-small {
     margin-top: var(--mg-top-small);
 }
 
-.logo{
+.font-color-blue {
+    color: var(--blue-color);
+}
+
+.logo {
     max-width: var(--logo-size);
 }
 
-.container-search{
+.container-search {
     border-radius: var(--input-search-radius);
     border: solid 0.5px var(--input-search-color);
     display: grid;
@@ -44,8 +52,10 @@
     grid-template-rows: 32px;
     max-width: 350px;
     position: relative;
+    box-shadow: 10px 3px 12px #cbcbcb;
 }
-.serach{
+
+.serach {
     background: none;
     padding: 12px;
     border: none;
@@ -53,7 +63,7 @@
     width: 100%;
 }
 
-.btn-search{
+.btn-search {
     background: var(--btn-search-color);
     border: none;
     border-top-right-radius: 30px;
@@ -65,35 +75,64 @@
 
 }
 
-.btn-search img{
+.btn-search img {
     height: 100%;
     max-width: 30px;
+    width: 3vw;
+    min-width: 20px;
 }
 
-.main-template{
+.main-template {
     display: grid;
     grid-template-columns: 1fr 5fr;
-    grid-template-rows: 1fr;
+    grid-template-rows: 350px;
     gap: 10px;
     padding: 0 25px;
 }
-
-.tmp/* div a changer*/{
-    border: solid 0.5px var(--input-search-color);
-}
-
-.wrapper-filter{
+.wrapper-filter {
     padding: 10px;
+    max-height: fit-content;
 }
 
 .wrapper-filter>div>img,
-.wrapper-filter>div>input{
-    min-width: 18px;
-    width: 10%;
+.wrapper-filter>div>input {
+    width: 20px;
+    height: 20px;
 }
 
 .wrapper-filter>div>h2,
-.wrapper-filter>div>p{
+.wrapper-filter>div>p {
     width: 90%;
     margin-left: 12px;
+}
+
+.wrapper-book-header>div{
+    width: 70%;
+    height: 5px;
+    background: #FFBF24;
+    border-radius: 10px;
+}
+
+
+.wrapper-book-items {
+    height: 100%;
+    flex-wrap: balance;
+    overflow: scroll;
+    padding: 10px 0;
+    justify-content: space-between;
+}
+
+.wrapper-book-items>.book-item {
+    min-width: 170px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: solid 2px #FFBF24;
+    border-radius: 10px;
+    box-shadow: 10px 3px 12px #cbcbcb;
+
+}
+
+.book-content-image>img {
+    width: 140px;
+    border-radius: 10px;
 }
